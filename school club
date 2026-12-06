@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="device-width", initial-scale="1.0">
+        <title>Campus clubs</title>
+        <link href="https://jsdelivr.net" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container my-5">
+            <h1 class="mb-4 text-centre">student clubs</h1>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <img scr="https://placeholder.com" class="card-img-top" alt="coding-club">
+                        <div class="card-body">
+                            <h5 class="card-tiyle">coding clubs</h5>
+                            <p class="card-text">buildproject, project algorithms, and prepare for hackathons together.</p>
+                        </div>
+                        <div card-footer bg-transparent bordre-top="0"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
